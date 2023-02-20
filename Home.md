@@ -1,7 +1,5 @@
-### While you're here, check out https://artbox.ai/ for Cool A.I Art Generation
+## While you're here, check out https://artbox.ai/ for Cool A.I Art Generation
 
-
-<h1>Welcome to the docs wiki!</h1>
 <br />
 <hr />
 <br />
